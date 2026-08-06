@@ -1,10 +1,6 @@
 <div align="center">
 
-# Agustin Gimenez
-
-### Applied AI · Technical operations · Data & QA systems
-
-**Systems builder with an operations mindset**
+<img src="assets/profile-banner.svg" alt="Agustin Gimenez — Applied AI, technical operations, data and QA systems" width="100%" />
 
 I turn operational friction into practical, traceable systems — combining
 applied AI, automation, data reliability, QA discipline, and technical delivery.

@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0f766e,100:0a66c2&height=190&section=header&text=Agustin%20Gimenez&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Applied%20AI%20%7C%20Technical%20operations%20%7C%20Data%20%26%20QA%20systems&descAlignY=57" alt="Agustin Gimenez — Applied AI, technical operations, data and QA systems" />
+# Agustin Gimenez
 
-# Systems builder with an operations mindset
+### Applied AI · Technical operations · Data & QA systems
+
+**Systems builder with an operations mindset**
 
 I turn operational friction into practical, traceable systems — combining
 applied AI, automation, data reliability, QA discipline, and technical delivery.

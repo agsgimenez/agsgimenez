@@ -32,6 +32,7 @@ and environment configuration across repositories and organizations.
 
 `JavaScript` `GitHub API` `CI/CD` `Release operations` `No backend`
 
+[Live overview](https://agsgimenez.github.io/gitops-dashboard/) ·
 [Source](https://github.com/agsgimenez/gitops-dashboard)
 
 ## What I build

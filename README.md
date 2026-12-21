@@ -1,9 +1,12 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Agustin Gimenez — Applied AI, technical operations, data and QA systems" width="100%" />
+<img src="assets/profile-banner.svg" alt="Agustin Gimenez — Technology, software development and digital solutions" width="100%" />
 
-I turn operational friction into practical, traceable systems — combining
-applied AI, automation, data reliability, QA discipline, and technical delivery.
+I turn needs into working technology — building digital products and sites,
+automating processes, and keeping systems fast, observable and maintainable.
+I lead technology and operations, including the QA and support teams, at an HR software company.
+
+[**agustingimenez.net.ar**](https://agustingimenez.net.ar) — projects, services and contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Agustin_Gimenez-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gimenez-agustin)
 ![Buenos Aires](https://img.shields.io/badge/Buenos_Aires-Argentina-111827?style=flat-square)
@@ -11,6 +14,22 @@ applied AI, automation, data reliability, QA discipline, and technical delivery.
 </div>
 
 ## Selected work
+
+### [GLYMM](https://glymm.com.ar)
+
+My own multitenant SaaS for salon management, designed and built end to end:
+web app, API, subscriptions and payments, per-business WhatsApp, and production operation.
+
+`.NET` `Nuxt` `PostgreSQL` `Cloudflare` `GitHub Actions`
+
+[Project notes](https://agustingimenez.net.ar/proyectos/glymm/)
+
+### [GYA Mensajería](https://gyamensajeria.com.ar)
+
+Commercial landing page for a courier service in Buenos Aires, designed, built
+and shipped for a client.
+
+`React` `TypeScript` `Vite` `Cloudflare Pages`
 
 ### [Workspace Portal](https://github.com/agsgimenez/workspace-portal)
 
@@ -35,6 +54,7 @@ and environment configuration across repositories and organizations.
 
 ## What I build
 
+- digital products and commercial websites, from idea to production
 - AI-assisted workflows and agents for real operational processes
 - API integrations and automation with validation and human oversight
 - SQL Server and Azure SQL performance improvements
